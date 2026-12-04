@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Insurance Proposal Form</title>
+<style>
+  body { font-family: Calibri, Arial, sans-serif; background: #f3f5f9; margin: 0; color: #1d2433; }
+  header { background: #1f3864; color: #fff; padding: 14px 24px; }
+  header h1 { margin: 0; font-size: 20px; } header p { margin: 4px 0 0; font-size: 13px; opacity: .85; }
+  form { max-width: 760px; margin: 20px auto; background: #fff; border: 1px solid #d6dbe6; border-radius: 6px; padding: 18px 22px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 12px; } legend { font-weight: 700; color: #1f3864; margin-bottom: 4px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+  label { display: block; font-size: 13px; font-weight: 600; margin: 8px 0 3px; }
+  input, select { width: 100%; padding: 7px; border: 1px solid #b8c0d0; border-radius: 4px; box-sizing: border-box; font-size: 14px; }
+  button { margin-top: 10px; padding: 9px 22px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; font-size: 15px; cursor: pointer; }
+  #result { max-width: 760px; margin: 0 auto 30px; }
+  .err { background: #fbebeb; border: 1px solid #e9b4b4; color: #8a1c1c; padding: 10px 14px; border-radius: 6px; }
+  .ok { background: #e5f4e4; border: 1px solid #a9d3a6; padding: 10px 14px; border-radius: 6px; }
+  #appointeeBox { display: none; }
+  footer { text-align: center; font-size: 12px; color: #667; padding-bottom: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Life Insurance Proposal Form</h1>
+  <p>Sample New Business proposal entry with field validation and underwriting decision</p>
+</header>
+<form id="f" novalidate>
+  <fieldset><legend>Proposer details</legend>
+    <div class="grid">
+      <div><label for="name">Full Name</label><input id="name" value="Rahul Patil"></div>
+      <div><label for="dob">Date of Birth</label><input id="dob" type="date" value="1995-06-15"></div>
+      <div><label for="mobile">Mobile Number</label><input id="mobile" maxlength="12" value="9876543210"></div>
+      <div><label for="email">Email</label><input id="email" value="rahul.patil@example.com"></div>
+      <div><label for="pan">PAN</label><input id="pan" maxlength="10" value="ABCDE1234F"></div>
+      <div><label for="smoker">Smoker?</label><select id="smoker"><option value="no">No</option><option value="yes">Yes</option></select></div>
+    </div>
+  </fieldset>
+  <fieldset><legend>Plan details</legend>
+    <div class="grid">
+      <div><label for="income">Annual Income (&#8377;)</label><input id="income" type="number" value="600000"></div>
+      <div><label for="sa">Sum Assured (&#8377;)</label><input id="sa" type="number" value="2500000"></div>
+    </div>
+  </fieldset>
+  <fieldset><legend>Nominee</legend>
+    <div class="grid">
+      <div><label for="nomineeName">Nominee Name</label><input id="nomineeName" value="Sneha Patil"></div>
+      <div><label for="nomineeAge">Nominee Age</label><input id="nomineeAge" type="number" value="28"></div>
+      <div id="appointeeBox"><label for="appointeeName">Appointee Name (nominee is a minor)</label><input id="appointeeName"></div>
+    </div>
+  </fieldset>
+  <label for="pdate">Proposal Date</label><input id="pdate" type="date" value="2026-12-01" style="max-width:200px">
+  <br><button type="submit">Submit Proposal</button>
+</form>
+<div id="result"></div>
+<footer>Sample rules for learning and test practice only. See docs/Business_Rules.md.</footer>
+<script src="proposal.js"></script>
+<script>
+const v = id => document.getElementById(id).value;
+const na = document.getElementById('nomineeAge');
+const toggleAppointee = () => document.getElementById('appointeeBox').style.display = Number(na.value) < 18 && na.value !== '' ? 'block' : 'none';
+na.addEventListener('input', toggleAppointee);
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = { name: v('name'), dob: v('dob'), proposalDate: v('pdate'), mobile: v('mobile'), email: v('email'),
+    pan: v('pan'), income: Number(v('income')), sumAssured: Number(v('sa')), smoker: v('smoker') === 'yes',
+    nomineeName: v('nomineeName'), nomineeAge: v('nomineeAge') === '' ? NaN : Number(v('nomineeAge')), appointeeName: v('appointeeName') };
+  const errors = Proposal.validate(f), r = document.getElementById('result');
+  if (errors.length) { r.innerHTML = '<div class="err"><b>Please correct the following:</b><br>' + errors.join('<br>') + '</div>'; return; }
+  const age = Proposal.ageAtEntry(f.dob, f.proposalDate);
+  r.innerHTML = '<div class="ok"><b>Underwriting decision: ' + Proposal.decision(f) + '</b><br>Age at entry: ' + age +
+    ' &middot; Max SA allowed (' + Proposal.incomeMultiple(age) + '&times; income): &#8377; ' + (f.income * Proposal.incomeMultiple(age)).toLocaleString('en-IN') +
+    ' &middot; Medical limit: &#8377; ' + Proposal.medicalLimit(age).toLocaleString('en-IN') + '</div>';
+});
+</script>
+</body>
+</html>

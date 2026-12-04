@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TC_UI_001",
+    "actual": "Appointee field visible",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UI_002",
+    "actual": "Appointee field hidden",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UI_003",
+    "actual": "1 red box with 9 error lines",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UI_004",
+    "actual": "Field accepted 12 characters",
+    "status": "Pass"
+  }
+]

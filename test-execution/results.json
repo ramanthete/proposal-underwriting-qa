@@ -1,0 +1,282 @@
+[
+  {
+    "id": "TC_FV_001",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_002",
+    "actual": [
+      "Name must be 3-50 letters and spaces only"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_003",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_004",
+    "actual": [
+      "Name must be 3-50 letters and spaces only"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_005",
+    "actual": [
+      "Name must be 3-50 letters and spaces only"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_006",
+    "actual": [
+      "Name must be 3-50 letters and spaces only"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_007",
+    "actual": 18,
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_008",
+    "actual": 17,
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_009",
+    "actual": [
+      "Age at entry must be 18 to 60 years"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_010",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_011",
+    "actual": [
+      "Age at entry must be 18 to 60 years"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_012",
+    "actual": [
+      "Enter a valid date of birth"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_013",
+    "actual": [
+      "Mobile must be 10 digits starting with 6-9"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_014",
+    "actual": [
+      "Mobile must be 10 digits starting with 6-9"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_015",
+    "actual": [
+      "Mobile must be 10 digits starting with 6-9"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_016",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_017",
+    "actual": [
+      "Enter a valid email address"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_018",
+    "actual": [
+      "Enter a valid email address"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_019",
+    "actual": [
+      "PAN must be in format AAAAA9999A"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_020",
+    "actual": [
+      "PAN must be in format AAAAA9999A"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_021",
+    "actual": [
+      "PAN must be in format AAAAA9999A"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_022",
+    "actual": [
+      "Annual income must be greater than 0"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_023",
+    "actual": [
+      "Sum Assured must be 1,00,000 to 1,00,00,000"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_024",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_025",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_026",
+    "actual": [
+      "Sum Assured must be 1,00,000 to 1,00,00,000"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_027",
+    "actual": [
+      "Appointee name is required when nominee is a minor"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_028",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_029",
+    "actual": [],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_030",
+    "actual": [
+      "Nominee age must be 0 to 100"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_FV_031",
+    "actual": [
+      "Name must be 3-50 letters and spaces only",
+      "Enter a valid date of birth",
+      "Mobile must be 10 digits starting with 6-9",
+      "Enter a valid email address",
+      "PAN must be in format AAAAA9999A",
+      "Annual income must be greater than 0",
+      "Sum Assured must be 1,00,000 to 1,00,00,000",
+      "Nominee name must be 3-50 letters and spaces only",
+      "Nominee age must be 0 to 100"
+    ],
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_001",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_002",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_003",
+    "actual": "Refer to Underwriter",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_004",
+    "actual": "Medicals Required",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_005",
+    "actual": "Refer to Underwriter",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_006",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_007",
+    "actual": "Refer to Underwriter",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_008",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_009",
+    "actual": "Medicals Required",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_010",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_011",
+    "actual": "Medicals Required",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_012",
+    "actual": "Medicals Required",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_013",
+    "actual": "Auto-Accept (STP)",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_014",
+    "actual": "Medicals Required",
+    "status": "Pass"
+  },
+  {
+    "id": "TC_UW_015",
+    "actual": "Validation Error",
+    "status": "Pass"
+  }
+]
